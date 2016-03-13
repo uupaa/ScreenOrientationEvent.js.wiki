@@ -11,28 +11,28 @@ ScreenOrientationEvent.js は、モバイルデバイスの回転をハンドリ
 | Chrome                | :o:                  | :o:                    |
 | Chrome for Android    | :o:                  | :o:                    |
 | Firefox for Android   | :o:                  | :o:                    |
-| IE11 (Windows 8.1)    | :o:                  | :o:                    |
 | Edge                  | :o:                  | :o:                    |
 | Mobile Safari         | :o:                  | :x:                    |
 | IE10                  | :x:                  | :x:                    |
+| IE11 (Windows 8.1)    | :x:                  | :x:                    |
 | IE11 (Windows 7)      | :x:                  | :x:                    |
 | Safari                | :x:                  | :x:                    |
 | Android Browser       | :x:                  | :x:                    |
 
 ScreenOrientationEvent.js は [ScreenOrientation API](http://caniuse.com/#search=orientation) API と window.orientation を利用して実装しています。以下はブラウザ毎の実装状況です。
 
-|                       | ScreenOrientation API | window.orientation |
-|-----------------------|-----------------------|--------------------|
-| Chrome                | 38+                   | :o:                |
-| Chrome for Android    | 39+                   | :o:                |
-| Firefox for Android   | :o: (prefixed)        | :o:                |
-| IE11 (Windows 8.1)    | :o: (prefixed)        | ?                  |
-| Edge                  | :o: (prefixed)        | ?                  |
-| Mobile Safari         | :x:                   | :o:                |
-| IE10                  | :x:                   | :x:                |
-| IE11 (Windows 7)      | :x:                   | ?                  |
-| Safari                | :x:                   | :x:                |
-| Android Browser       | :x:                   | :x:                |
+|                       | ScreenOrientation API | window.orientation | W3C Spec    |
+|-----------------------|-----------------------|--------------------|-------------|
+| Chrome                | 38+                   | :o:                | [NEW](https://w3c.github.io/screen-orientation/) |
+| Chrome for Android    | 39+                   | :o:                | [NEW](https://w3c.github.io/screen-orientation/) |
+| Firefox for Android   | :o: (prefixed)        | :o:                | [NEW](https://w3c.github.io/screen-orientation/) |
+| Edge                  | :o: (prefixed)        | ?                  | [NEW](https://w3c.github.io/screen-orientation/) |
+| Mobile Safari         | :x:                   | :o:                |             |
+| IE10                  | :x:                   | :x:                |             |
+| IE11 (Windows 8.1)    | :o: (prefixed)        | ?                  | [OLD](https://www.w3.org/TR/2012/WD-screen-orientation-20121206/) |
+| IE11 (Windows 7)      | :x:                   | ?                  |             |
+| Safari                | :x:                   | :x:                |             |
+| Android Browser       | :x:                   | :x:                |             |
 
 ```js
 window.onload = function() {
@@ -61,4 +61,3 @@ function _setBodyColor(orientation) {
 }
 
 ```
-
