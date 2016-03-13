@@ -8,31 +8,31 @@ ScreenOrientationEvent.js は、モバイルデバイスの回転をハンドリ
 
 |                       | ScreenOrientation.on | ScreenOrientation.lock |
 |-----------------------|----------------------|------------------------|
-| Chrome                | YES                  | YES                    |
-| Chrome for Android    | YES                  | YES                    |
-| Firefox for Android   | YES                  | YES                    |
-| IE11 (Windows 8.1)    | YES                  | YES                    |
-| Edge                  | YES                  | YES                    |
-| Mobile Safari         | YES                  | NO                     |
-| IE10                  | NO                   | NO                     |
-| IE11 (Windows 7)      | NO                   | NO                     |
-| Safari                | NO                   | NO                     |
-| Android Browser       | NO                   | NO                     |
+| Chrome                | :o:                  | :o:                    |
+| Chrome for Android    | :o:                  | :o:                    |
+| Firefox for Android   | :o:                  | :o:                    |
+| IE11 (Windows 8.1)    | :o:                  | :o:                    |
+| Edge                  | :o:                  | :o:                    |
+| Mobile Safari         | :o:                  | :x:                    |
+| IE10                  | :x:                  | :x:                    |
+| IE11 (Windows 7)      | :x:                  | :x:                    |
+| Safari                | :x:                  | :x:                    |
+| Android Browser       | :x:                  | :x:                    |
 
 ScreenOrientationEvent.js は [ScreenOrientation API](http://caniuse.com/#search=orientation) API と window.orientation を利用して実装しています。以下はブラウザ毎の実装状況です。
 
 |                       | ScreenOrientation API | window.orientation |
 |-----------------------|-----------------------|--------------------|
-| Chrome                | 38+                   | YES                |
-| Chrome for Android    | 39+                   | YES                |
-| Firefox for Android   | YES (prefixed)        | YES                |
-| IE11 (Windows 8.1)    | YES (prefixed)        | ?                  |
-| Edge                  | YES (prefixed)        | ?                  |
-| Mobile Safari         | NO                    | YES                |
-| IE10                  | NO                    | NO                 |
-| IE11 (Windows 7)      | NO                    | ?                  |
-| Safari                | NO                    | NO                 |
-| Android Browser       | NO                    | NO                 |
+| Chrome                | 38+                   | :o:                |
+| Chrome for Android    | 39+                   | :o:                |
+| Firefox for Android   | :o: (prefixed)        | :o:                |
+| IE11 (Windows 8.1)    | :o: (prefixed)        | ?                  |
+| Edge                  | :o: (prefixed)        | ?                  |
+| Mobile Safari         | :x:                   | :o:                |
+| IE10                  | :x:                   | :x:                |
+| IE11 (Windows 7)      | :x:                   | ?                  |
+| Safari                | :x:                   | :x:                |
+| Android Browser       | :x:                   | :x:                |
 
 ```js
 window.onload = function() {
@@ -61,3 +61,4 @@ function _setBodyColor(orientation) {
 }
 
 ```
+
