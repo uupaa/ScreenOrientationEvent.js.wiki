@@ -12,7 +12,7 @@ ScreenOrientationEvent.js は、モバイルデバイスの回転をハンドリ
 | Chrome for Android    | YES                  | YES                    |
 | Firefox for Android   | YES                  | YES                    |
 | IE11 (Windows 8.1)    | YES                  | YES                    |
-| Edge                  | YES                  | NO                     |
+| Edge                  | YES                  | YES                    |
 | Mobile Safari         | YES                  | NO                     |
 | IE10                  | NO                   | NO                     |
 | IE11 (Windows 7)      | NO                   | NO                     |
@@ -61,4 +61,3 @@ function _setBodyColor(orientation) {
 }
 
 ```
-
