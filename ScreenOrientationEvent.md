@@ -74,14 +74,14 @@ ScreenOrientationEvent.end();
 
 ## ScreenOrientationEvent.orientation
 
-ScreenOrientationEvent.orientation:UINT16 は、現在の回転状況を 0, 90, 180, 270 の数値で返します。
+ScreenOrientationEvent.orientation():UINT16 は、現在の回転状況を 0, 90, 180, 270 の数値で返します。
 
 - デバイスのデフォルトの向きが縦の場合は、縦持ちした状態で 0 を返し、右下方向に 90 度回転(横持ち)すると 90 を返します。
 - デバイスのデフォルトの向きが横の場合は、横持ちした状態で 0 を返し、右下方向に 90 度回転(縦持ち)すると 90 を返します。
 
 ```js
 if (ScreenOrientationEvent.enable) {
-    console.log( ScreenOrientationEvent.orientation ); // 0 or 90 or 180 or 270
+    console.log( ScreenOrientationEvent.orientation() ); // 0 or 90 or 180 or 270
 }
 ```
 
