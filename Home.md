@@ -25,14 +25,14 @@ ScreenOrientationEvent.js は [ScreenOrientation API](http://caniuse.com/#search
 
 |                       | ScreenOrientation API | window.orientation | W3C Spec    |
 |-----------------------|-----------------------|--------------------|-------------|
-| Chrome                | 38+                   | :o:                | [NEW](https://w3c.github.io/screen-orientation/) |
-| Chrome for Android    | 39+                   | :o:                | [NEW](https://w3c.github.io/screen-orientation/) |
-| Firefox for Android   | :o: (prefixed)        | :o:                | [NEW](https://w3c.github.io/screen-orientation/) |
-| Edge                  | :o: (prefixed)        | ?                  | [NEW](https://w3c.github.io/screen-orientation/) |
+| Chrome                | 38+                   | :o:                | [NEW SPEC](https://w3c.github.io/screen-orientation/) |
+| Chrome for Android    | 39+                   | :o:                | [NEW SPEC](https://w3c.github.io/screen-orientation/) |
+| Firefox for Android   | :o: (prefixed)        | :o:                | [NEW SPEC](https://w3c.github.io/screen-orientation/) |
+| Edge                  | :o: (prefixed)        | ?                  | [NEW SPEC](https://w3c.github.io/screen-orientation/) |
 | Mobile Safari         | :x:                   | :o:                |             |
 | IE10                  | :x:                   | :x:                |             |
-| IE11 (Windows 8.1)    | :o: (prefixed)        | ?                  | [OLD](https://www.w3.org/TR/2012/WD-screen-orientation-20121206/) |
-| IE11 (Windows 7)      | :x:                   | ?                  |             |
+| IE11 (Windows 8.1)    | :o: (prefixed)        | :x:                | [OLD SPEC](https://www.w3.org/TR/2012/WD-screen-orientation-20121206/) |
+| IE11 (Windows 7)      | :x:                   | :x:                |             |
 | Safari                | :x:                   | :x:                |             |
 | Android Browser       | :x:                   | :x:                |             |
 
