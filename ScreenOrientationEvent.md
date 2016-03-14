@@ -8,14 +8,22 @@ If you want [publish to global namespace](https://github.com/uupaa/WebModule/wik
 
 ## API
 
-- [ScreenOrientationEvent.enable](#screenorientationeventenable) ScreenOrientationEvent が利用可能な場合に true を返します
-- [ScreenOrientationEvent.on](#screenorientationeventon) 回転イベントをハンドリングする関数を登録します
-- [ScreenOrientationEvent.off](#screenorientationeventoff) 回転イベントをハンドリングする関数の登録を解除します
-- [ScreenOrientationEvent.end](#screenorientationeventend) 回転イベントをハンドリングする関数の登録を全て解除し、イベントハンドリングを終了します
-- [ScreenOrientationEvent.orientation](#screenorientationeventorientation) 現在の回転状況を 0, 90, 180, 270 の数値で返します
-- [ScreenOrientationEvent.lock](#screenorientationeventlock) 画面の回転をロックします
-- [ScreenOrientationEvent.unlock](#screenorientationeventunlock) 画面の回転ロックを解除します
-- [ScreenOrientationEvent.isLocked](#screenorientationeventislocked) 画面の回転ロック中に true を返します
+- [ScreenOrientationEvent.enable](#screenorientationeventenable)
+    - ScreenOrientationEvent が利用可能な場合に true を返します
+- [ScreenOrientationEvent.on()](#screenorientationeventon)
+    - 回転イベントをハンドリングする関数を登録します
+- [ScreenOrientationEvent.off()](#screenorientationeventoff)
+    - 回転イベントをハンドリングする関数の登録を解除します
+- [ScreenOrientationEvent.end()](#screenorientationeventend)
+    - 回転イベントをハンドリングする関数の登録を全て解除し、イベントハンドリングを終了します
+- [ScreenOrientationEvent.orientation()](#screenorientationeventorientation)
+    - 現在の回転状況を 0, 90, 180, 270 の数値で返します
+- [ScreenOrientationEvent.lock()](#screenorientationeventlock)
+    - 画面の回転をロックします
+- [ScreenOrientationEvent.unlock()](#screenorientationeventunlock)
+    - 画面の回転ロックを解除します
+- [ScreenOrientationEvent.isLocked()](#screenorientationeventislocked)
+    - 画面の回転ロック中に true を返します
 
 ## ScreenOrientationEvent.enable
 
