@@ -8,14 +8,14 @@ If you want [publish to global namespace](https://github.com/uupaa/WebModule/wik
 
 ## API
 
-- [ScreenOrientationEvent.enable](#screenorientationEvent_enable) ScreenOrientationEvent が利用可能な場合に true を返します
-- [ScreenOrientationEvent.on](#screenorientationEvent_on) 回転イベントをハンドリングする関数を登録します
-- [ScreenOrientationEvent.off](#screenorientationEvent_off) 回転イベントをハンドリングする関数の登録を解除します
-- [ScreenOrientationEvent.clear](#screenorientationEvent_clear) 回転イベントをハンドリングする関数の登録を全て解除し、イベントハンドリングを終了します
-- [ScreenOrientationEvent.orientation](#screenorientationEvent_orientation) 現在の回転状況を 0, 90, 180, 270 の数値で返します
-- [ScreenOrientationEvent.lock](#screenorientationEvent_lock) 画面の回転をロックします
-- [ScreenOrientationEvent.unlock](#screenorientationEvent_unlock) 画面の回転ロックを解除します
-- [ScreenOrientationEvent.isLocked](#screenorientationEvent_isLocked) 画面の回転ロック中に true を返します
+- [ScreenOrientationEvent.enable](#screenorientationeventenable) ScreenOrientationEvent が利用可能な場合に true を返します
+- [ScreenOrientationEvent.on](#screenorientationeventon) 回転イベントをハンドリングする関数を登録します
+- [ScreenOrientationEvent.off](#screenorientationeventoff) 回転イベントをハンドリングする関数の登録を解除します
+- [ScreenOrientationEvent.end](#screenorientationeventend) 回転イベントをハンドリングする関数の登録を全て解除し、イベントハンドリングを終了します
+- [ScreenOrientationEvent.orientation](#screenorientationeventorientation) 現在の回転状況を 0, 90, 180, 270 の数値で返します
+- [ScreenOrientationEvent.lock](#screenorientationeventlock) 画面の回転をロックします
+- [ScreenOrientationEvent.unlock](#screenorientationeventunlock) 画面の回転ロックを解除します
+- [ScreenOrientationEvent.isLocked](#screenorientationeventislocked) 画面の回転ロック中に true を返します
 
 ## ScreenOrientationEvent.enable
 
@@ -53,15 +53,15 @@ function handleEvent(orientation, eventType) {
 ScreenOrientationEvent.off(**callback**:Function):void は、登録済みの回転イベントをハンドリングする関数を削除します。
 
 
-## ScreenOrientationEvent.clear
+## ScreenOrientationEvent.end
 
-ScreenOrientationEvent.clear() は、リソースを解放します。
+ScreenOrientationEvent.end() は、リソースを解放します。
 
 - 回転イベントをハンドリングする関数の登録を全て解除します
-- ScreenOrientationEvent.clear() 実行後は ScreenOrientationEvent.on() は機能しません
+- ScreenOrientationEvent.end() 実行後は ScreenOrientationEvent.on() は機能しません
 
 ```js
-ScreenOrientationEvent.clear();
+ScreenOrientationEvent.end();
 ```
 
 ## ScreenOrientationEvent.orientation
