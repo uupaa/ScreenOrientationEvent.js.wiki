@@ -3,7 +3,7 @@ ScreenOrientationEvent.js は、モバイルデバイスの回転をハンドリ
 ## Features
 
 - [ScreenOrientationEvent.on](ScreenOrientationEvent#on)(), [off](ScreenOrientationEvent#off)() で回転イベントをハンドリングできます
-- [ScreenOrientationEvent.orientation](ScreenOrientationEvent#orientation) で現在のデバイスの回転方向を取得できます
+- [ScreenOrientationEvent.orientation](ScreenOrientationEvent#orientation)() で現在のデバイスの回転方向を取得できます
 - [ScreenOrientationEvent.lock](ScreenOrientationEvent#lock)(), [unlock](ScreenOrientationEvent#unlock)() で回転のロックとアンロックを行えます
 
 ## Browser compatibility
