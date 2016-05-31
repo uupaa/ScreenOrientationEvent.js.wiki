@@ -9,7 +9,7 @@ If you want [publish to global namespace](https://github.com/uupaa/WebModule/wik
 ## API
 
 - [ScreenOrientationEvent.enable](#screenorientationeventenable)
-    - ScreenOrientationEvent が利用可能な場合に true を返します
+    - ScreenOrientationEvent が利用可能な場合に true になります
 - [ScreenOrientationEvent.on()](#screenorientationeventon)
     - 回転イベントをハンドリングする関数を登録します
 - [ScreenOrientationEvent.off()](#screenorientationeventoff)
@@ -18,6 +18,8 @@ If you want [publish to global namespace](https://github.com/uupaa/WebModule/wik
     - 回転イベントをハンドリングする関数の登録を全て解除し、イベントハンドリングを終了します
 - [ScreenOrientationEvent.orientation()](#screenorientationeventorientation)
     - 現在の回転状況を 0, 90, 180, 270 の数値で返します
+- [ScreenOrientationEvent.enableLock](#screenorientationeventenablelock)
+    - 画面の回転ロックが利用可能な場合に true になります
 - [ScreenOrientationEvent.lock()](#screenorientationeventlock)
     - 画面の回転をロックします
 - [ScreenOrientationEvent.unlock()](#screenorientationeventunlock)
@@ -85,6 +87,16 @@ if (ScreenOrientationEvent.enable) {
 }
 ```
 
+## ScreenOrientationEvent.enableLock
+
+ScreenOrientationEvent.enableLock:Boolean は、画面の回転ロックが利用可能な場合に true になります。
+
+```js
+if (ScreenOrientationEvent.enableLock) {
+    // 画面の回転をロック可能です
+}
+```
+
 ## ScreenOrientationEvent.lock
 
 ScreenOrientationEvent.lock(**orientations**:OrientationString|OrientationStringArray, **lockedCallback**:Function = null, **failedCallback**:Function = null):void は、画面の回転をロックします。
@@ -107,7 +119,7 @@ ScreenOrientationEvent.lock(**orientations**:OrientationString|OrientationString
 画面の回転をロックする前にフルスクリーンモードにしておく必要があります。
 
 ```js
-if (ScreenOrientationEvent.enable) {
+if (ScreenOrientationEvent.enableLock) {
     if (document.fullscreenEnabled) {
         document.body.requestFullScreen();
         ScreenOrientationEvent.lock("portrait");
@@ -121,7 +133,7 @@ if (ScreenOrientationEvent.enable) {
 ScreenOrientationEvent.unlock():void は、画面の回転ロックを解除します。
 
 ```js
-if (ScreenOrientationEvent.enable) {
+if (ScreenOrientationEvent.enableLock) {
     ScreenOrientationEvent.unlock();
 }
 ```
@@ -131,7 +143,7 @@ if (ScreenOrientationEvent.enable) {
 ScreenOrientationEvent.isLocked():Boolean は、画面の回転ロック中なら true を返します。
 
 ```js
-if (ScreenOrientationEvent.enable) {
+if (ScreenOrientationEvent.enableLock) {
     if (document.fullscreenEnabled) {
         document.body.requestFullScreen();
         ScreenOrientationEvent.lock("portrait", function() {
@@ -144,3 +156,4 @@ if (ScreenOrientationEvent.enable) {
     }
 }
 ```
+
