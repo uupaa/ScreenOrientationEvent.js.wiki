@@ -1,4 +1,4 @@
-ScreenOrientationEvent.js は、モバイルデバイスの回転をハンドリングする手段を提供します。
+ScreenOrientationEvent.js は、モバイルデバイスの回転と回転のロックをハンドリングする手段を提供します。
 
 ## Features
 
@@ -63,3 +63,4 @@ function _setBodyColor(orientation) {
 }
 
 ```
+
